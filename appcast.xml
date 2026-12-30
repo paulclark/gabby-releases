@@ -4,6 +4,14 @@
     <title>Gabby</title>
     <!-- releases -->
     <item>
+      <title>Gabby 0.2.9</title>
+      <pubDate>Wed, 30 Dec 2026 22:25:13 +0000</pubDate>
+      <sparkle:version>0.2.9</sparkle:version>
+      <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/paulclark/gabby-releases/releases/download/v0.2.9/Gabby-0.2.9.zip" type="application/octet-stream" sparkle:edSignature="LWpPKlV/A8Kze5Dv8imqlMs4enb4Dr9dw6LqFRzh8YxHbt0Jx/d5UnPHzy8SQQeGs1XxaXwqOqSvcxkyfYYNBA==" length="15299578"/>
+    </item>
+    <item>
       <title>Gabby 0.2.8</title>
       <pubDate>Wed, 30 Dec 2026 16:51:07 +0000</pubDate>
       <sparkle:version>0.2.8</sparkle:version>
